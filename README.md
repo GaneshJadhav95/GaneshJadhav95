@@ -1,166 +1,71 @@
 <h1 align="center">Hi 👋, I'm Ganesh Jadhav</h1>
-<h3 align="center">💻 Software Development Trainer & Full Stack Developer from India 🇮🇳</h3>
+<p align="center"><strong>Full Stack Developer &amp; Software Development Trainer · India 🇮🇳</strong></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=4000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Software+Development+Trainer;Full+Stack+Web+Developer;React.js+%7C+PHP+%7C+MySQL;Building+Modern+Web+Applications;Always+Learning+New+Technologies" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&amp;weight=600&amp;size=23&amp;duration=3500&amp;pause=1000&amp;color=00A6DF&amp;center=true&amp;vCenter=true&amp;width=540&amp;lines=Building+interfaces+with+React;Developing+REST+APIs+with+PHP+and+MySQL;Teaching+JavaScript+through+practice" alt="I build React interfaces, develop PHP APIs and teach JavaScript." />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=GaneshJadhav95&label=Profile%20Views&color=0e75b6&style=flat" />
+  <a href="https://www.linkedin.com/in/ganesh-jadhav-9300b31b8/">LinkedIn</a> ·
+  <a href="mailto:ganeshjadhav7974@gmail.com">ganeshjadhav7974@gmail.com</a> ·
+  <a href="https://github.com/GaneshJadhav95?tab=repositories">Repositories</a>
 </p>
 
----
+## About me
 
-# 💫 About Me
+I build web applications with **React, PHP and MySQL**. My work covers both sides of a feature, from the screen a waiter uses to track an order to the API that decides which orders they can see.
 
-Hi 👋, I'm **Ganesh Jadhav**, a passionate **Software Development Trainer & Full Stack Developer** from India.
+I also teach **HTML, CSS and JavaScript**. I give students small coding exercises and ask them to explain how their code works, especially when the output surprises them.
 
-I have completed a **Diploma in Civil Engineering** and a **Full Stack Web Development** course. Currently, I work as a **Software Development Trainer & Developer**, where I teach aspiring developers modern web technologies while designing and developing responsive, scalable, and user-friendly web applications.
+I moved into software development after completing a **Diploma in Civil Engineering** and a **Full Stack Web Development course**. I'm now pursuing a **B.Tech in Computer Science and Engineering** and learning **Laravel** by building a student management application.
 
-I have hands-on experience with **HTML, CSS, JavaScript, jQuery, AJAX, PHP, MySQL, React.js, Bootstrap, Tailwind CSS, and Git**.
+## Featured projects
 
-I enjoy building responsive websites, developing REST APIs, solving real-world programming challenges, and continuously learning modern technologies to improve my development skills.
+| Project | What I built |
+| --- | --- |
+| **Shahi Desk** | Hotel and restaurant management tools for guest ordering, kitchen queues and billing. I worked on API permissions so staff can access orders for their assigned hotels. |
+| **DSCL College Management** | An admin dashboard for verifying student documents, tracking fees, assigning classes to teachers and scheduling exams. |
+| **[Fitness Arena Gym](https://fitnessarenagym.in/)** | A responsive gym website built with React and Tailwind CSS, connected to a PHP REST API. |
+| **[Trinetra Digital Solution](https://trinetratechsolution.in/)** | A business website with a PHP admin panel for managing page titles, search descriptions and social sharing previews. |
 
----
+## Tech stack
 
-## 🚀 Current Focus
-
-- 💼 Working as a **Software Development Trainer & Developer**
-- 🌱 Learning modern web technologies
-- 🚀 Building Full Stack Web Applications
-- ⚛️ Creating modern React.js projects
-- 👨‍🏫 Teaching Web Development
-
----
-
-## 💡 What I Do
-
-- 🌐 Responsive Website Development
-- ⚛️ React.js Application Development
-- 🖥️ PHP & MySQL Backend Development
-- 🔗 REST API Development & Integration
-- 🎨 Modern UI Design using Tailwind CSS
-- 📱 Mobile-Friendly Websites
-- 👨‍🏫 Software Development Training
-
----
-
-# 🌐 Connect With Me
-
-<p align="left">
-<a href="https://www.linkedin.com/in/ganesh-jadhav-9300b31b8/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:ganeshjadhav7974@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,php,mysql,nodejs,git,github,vscode&amp;perline=6" alt="HTML, CSS, JavaScript, React, Tailwind CSS, Bootstrap, PHP, MySQL, Node.js, Git, GitHub and VS Code" />
 </p>
 
----
+- **Frontend** · HTML5, CSS3, JavaScript, React, jQuery, Tailwind CSS, Bootstrap
+- **Backend and data** · PHP, MySQL, Node.js, REST APIs, AJAX, JWT authentication
+- **Tools** · Git, GitHub, VS Code, XAMPP
 
-# 💻 Tech Stack
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,php,mysql,bootstrap,tailwind,git,github,vscode" />
-</p>
-
-<p align="left">
-<img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white"/>
-<img src="https://img.shields.io/badge/AJAX-00599C?style=for-the-badge"/>
-</p>
-
----
-
-# 📊 GitHub Stats
+## GitHub activity
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=GaneshJadhav95&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaneshJadhav95&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GaneshJadhav95&amp;theme=tokyo-night&amp;hide_border=true" width="100%" alt="Ganesh Jadhav's recent GitHub contributions" />
 </p>
 
----
-
-# 🔥 GitHub Streak
+<details>
+<summary>View GitHub stats, languages, streak and trophies</summary>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=GaneshJadhav95&theme=tokyonight&hide_border=true"/>
+  <img width="52%" src="https://github-readme-stats.vercel.app/api?username=GaneshJadhav95&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github" alt="GitHub statistics" />
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaneshJadhav95&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used languages in public repositories" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=GaneshJadhav95&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" />
+</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=GaneshJadhav95&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=8&amp;column=4" alt="GitHub profile trophies" />
 </p>
 
----
+</details>
 
-# 🏆 GitHub Trophies
+---
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=GaneshJadhav95&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8"/>
+  <strong>Open to full stack and backend developer roles.</strong><br />
+  <a href="mailto:ganeshjadhav7974@gmail.com">Get in touch</a>
 </p>
-
----
-
-# 📈 Contribution Graph
-
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=GaneshJadhav95&theme=tokyo-night&hide_border=true"/>
+  <img src="https://komarev.com/ghpvc/?username=GaneshJadhav95&amp;label=Profile%20Views&amp;color=0e75b6&amp;style=flat" alt="Profile views" />
 </p>
-
----
-
-# 🛠️ Languages & Tools
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html" />
-<img src="https://skillicons.dev/icons?i=css" />
-<img src="https://skillicons.dev/icons?i=js" />
-<img src="https://skillicons.dev/icons?i=react" />
-<img src="https://skillicons.dev/icons?i=php" />
-<img src="https://skillicons.dev/icons?i=mysql" />
-<img src="https://skillicons.dev/icons?i=bootstrap" />
-<img src="https://skillicons.dev/icons?i=tailwind" />
-<img src="https://skillicons.dev/icons?i=git" />
-<img src="https://skillicons.dev/icons?i=github" />
-<img src="https://skillicons.dev/icons?i=vscode" />
-</p>
-
----
-
-# 💬 Ask Me About
-
-- HTML5
-- CSS3
-- JavaScript
-- React.js
-- PHP
-- MySQL
-- jQuery
-- AJAX
-- Bootstrap
-- Tailwind CSS
-- Git
-- REST APIs
-- Responsive Web Design
-
----
-
-# 📚 Currently Learning
-
-- Advanced React.js
-- Modern JavaScript
-- UI/UX Best Practices
-- Performance Optimization
-
----
-
-# ✨ Quote
-
-> **"The best way to become a great developer is to keep building, keep learning, and never stop improving." 🚀**
-
----
-
-<div align="center">
-
-### ⭐ Thanks for visiting my profile!
-
-If you like my work, don't forget to ⭐ my repositories.
-
-</div>
