@@ -1,14 +1,20 @@
 <h1 align="center">Hi 👋, I'm Ganesh Jadhav</h1>
-<p align="center"><strong>Full Stack Developer &amp; Software Development Trainer · India 🇮🇳</strong></p>
+<h2 align="center">Full Stack Developer &amp; Software Development Trainer 🇮🇳</h2>
+<h3 align="center">Currently working at Versatile Technology</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&amp;weight=600&amp;size=23&amp;duration=3500&amp;pause=1000&amp;color=00A6DF&amp;center=true&amp;vCenter=true&amp;width=540&amp;lines=Building+interfaces+with+React;Developing+REST+APIs+with+PHP+and+MySQL;Teaching+JavaScript+through+practice" alt="I build React interfaces, develop PHP APIs and teach JavaScript." />
+  <img width="100%" src="https://readme-typing-svg.herokuapp.com?font=Poppins&amp;weight=700&amp;size=36&amp;duration=3000&amp;pause=1200&amp;color=009CD4&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=90&amp;lines=Building+interfaces+with+React;Writing+REST+APIs+with+PHP;Teaching+JavaScript+by+example" alt="Building React interfaces, writing PHP APIs and teaching JavaScript in India" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ganesh-jadhav-9300b31b8/">LinkedIn</a> ·
-  <a href="mailto:ganeshjadhav7974@gmail.com">ganeshjadhav7974@gmail.com</a> ·
-  <a href="https://github.com/GaneshJadhav95?tab=repositories">Repositories</a>
+  <strong>HTML5 · CSS3 · JavaScript · React.js · jQuery<br />
+  AJAX · PHP · MySQL · Bootstrap · Tailwind CSS</strong>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ganesh-jadhav-9300b31b8/"><img height="34" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:ganeshjadhav7974@gmail.com"><img height="34" src="https://img.shields.io/badge/Email_me-B42318?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me" /></a>
+  <a href="https://github.com/GaneshJadhav95?tab=repositories"><img height="34" src="https://img.shields.io/badge/Projects-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub projects" /></a>
 </p>
 
 ## About me
@@ -26,16 +32,15 @@ I moved into software development after completing a **Diploma in Civil Engineer
 | **Shahi Desk** | Hotel and restaurant management tools for guest ordering, kitchen queues and billing. I worked on API permissions so staff can access orders for their assigned hotels. |
 | **DSCL College Management** | An admin dashboard for verifying student documents, tracking fees, assigning classes to teachers and scheduling exams. |
 | **[Fitness Arena Gym](https://fitnessarenagym.in/)** | A responsive gym website built with React and Tailwind CSS, connected to a PHP REST API. |
-| **[Trinetra Digital Solution](https://trinetratechsolution.in/)** | A business website with a PHP admin panel for managing page titles, search descriptions and social sharing previews. |
 
 ## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,php,mysql,nodejs,git,github,vscode&amp;perline=6" alt="HTML, CSS, JavaScript, React, Tailwind CSS, Bootstrap, PHP, MySQL, Node.js, Git, GitHub and VS Code" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,jquery,react,tailwind,bootstrap,php,mysql,nodejs,git,github,vscode&amp;perline=7" alt="HTML, CSS, JavaScript, jQuery, React, Tailwind CSS, Bootstrap, PHP, MySQL, Node.js, Git, GitHub and VS Code" />
 </p>
 
-- **Frontend** · HTML5, CSS3, JavaScript, React, jQuery, Tailwind CSS, Bootstrap
-- **Backend and data** · PHP, MySQL, Node.js, REST APIs, AJAX, JWT authentication
+- **Frontend** · HTML5, CSS3, JavaScript, React, jQuery, AJAX, Tailwind CSS, Bootstrap
+- **Backend and data** · PHP, MySQL, Node.js, REST APIs, JWT authentication
 - **Tools** · Git, GitHub, VS Code, XAMPP
 
 ## GitHub activity
