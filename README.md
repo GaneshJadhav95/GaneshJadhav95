@@ -3,7 +3,7 @@
 <h3 align="center">Currently working at Versatile Technology</h3>
 
 <p align="center">
-  <img width="100%" src="https://readme-typing-svg.herokuapp.com?font=Poppins&amp;weight=700&amp;size=36&amp;duration=3000&amp;pause=1200&amp;color=009CD4&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=90&amp;lines=Building+interfaces+with+React;Writing+REST+APIs+with+PHP;Teaching+JavaScript+by+example" alt="Building React interfaces, writing PHP APIs and teaching JavaScript in India" />
+  <img width="100%" src="https://readme-typing-svg.herokuapp.com?font=Poppins&amp;weight=700&amp;size=36&amp;duration=3000&amp;pause=1200&amp;color=009CD4&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=90&amp;lines=Building+interfaces+with+React;Writing+REST+APIs+with+PHP;Teaching+full+stack+web+development" alt="Building React interfaces, writing PHP APIs and teaching full stack web development in India" />
 </p>
 
 <p align="center">
@@ -21,9 +21,18 @@
 
 I build web applications with **React, PHP and MySQL**. My work covers both sides of a feature, from the screen a waiter uses to track an order to the API that decides which orders they can see.
 
-I also teach **HTML, CSS and JavaScript**. I give students small coding exercises and ask them to explain how their code works, especially when the output surprises them.
-
 I moved into software development after completing a **Diploma in Civil Engineering** and a **Full Stack Web Development course**. I'm now pursuing a **B.Tech in Computer Science and Engineering** and learning **Laravel** by building a student management application.
+
+## What I teach at Versatile Technology
+
+I teach full stack web development, from designing a responsive page to saving and retrieving data in MySQL.
+
+- **Page structure and layout** · HTML5, CSS3, Bootstrap and Tailwind CSS
+- **Interactive interfaces** · JavaScript, jQuery and React.js
+- **Client-server communication** · AJAX and REST APIs
+- **Backend and databases** · PHP and MySQL
+
+I give students coding exercises and ask them to explain how their code works, especially when the output surprises them.
 
 ## Featured projects
 
